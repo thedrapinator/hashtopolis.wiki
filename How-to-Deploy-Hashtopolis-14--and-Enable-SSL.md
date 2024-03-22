@@ -326,11 +326,11 @@ sudo docker run -it --entrypoint /bin/bash hashtopolis/backend:latest
 docker exec -it db /bin/bash
 
 Root on a container Example:
-sudo docker exec -u 0 -it 6299c3077c0e bash
+sudo docker exec -u 0 -it <container> bash
 
 ## 500 Agent Cant Send Solve Error Due to Insufficient Memory Fix:
 Get root on docker:
-sudo docker exec -u 0 -it 6299c3077c0e bash
+sudo docker exec -u 0 -it <container> bash
 Create .htaccess file and increase memory:
 
 root@[XXXXX:/var/www/html#](http://XXXXX/var/www/html) cat .htaccess 
