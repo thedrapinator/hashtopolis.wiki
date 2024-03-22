@@ -192,7 +192,7 @@ Note: uncomment for the cert being used (bold text)
 
 
 
-        `access_log      /var/log/nginx/beast.access.log;`
+        `access_log      /var/log/nginx/hashtopolis.access.log;`
 
        
 
