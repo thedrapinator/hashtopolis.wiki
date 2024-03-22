@@ -6,7 +6,7 @@ This guide explains how to deploy the new version of hashtopolis which now uses 
 `MYSQL_DATABASE=hashtopolis`
 `MYSQL_USER=hashtopolis`
 `MYSQL_PASSWORD=XXXXX`
-
+    
 `HASHTOPOLIS_ADMIN_USER=admin`
 `HASHTOPOLIS_ADMIN_PASSWORD=XXXXX`
 `HASHTOPOLIS_DB_HOST=db`
