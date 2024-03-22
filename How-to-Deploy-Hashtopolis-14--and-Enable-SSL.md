@@ -55,7 +55,7 @@ Next the docker compose file must be edited to only open ports to localhost (cha
 
         ports:    
 
-          - **127.0.0.1:8080**:80    
+          - 127.0.0.1:8080:80    
 
       db:    
 
@@ -97,7 +97,7 @@ Next the docker compose file must be edited to only open ports to localhost (cha
 
         ports:    
 
-          - **127.0.0.1:4200**:80    
+          - 127.0.0.1:4200:80    
 
     volumes:    
 
@@ -199,11 +199,11 @@ Note: uncomment for the cert being used (bold text)
             #ssl_trusted_certificate  /etc/letsencrypt/live/mydomain/chain.pem;    
 
             #ssl_certificate /etc/ssl/certs/hashtopolis.crt;    
-            ssl_certificate /etc/ssl/certs/**domain.com.crt**;    
+            ssl_certificate /etc/ssl/certs/domain.com.crt;    
        
 
             #ssl_certificate_key /etc/ssl/private/hashtopolis.key;    
-            ssl_certificate_key /etc/ssl/private/**domain.com.key**;    
+            ssl_certificate_key /etc/ssl/private/domain.com.key;    
        
 
             ssl_trusted_certificate /etc/ssl/certs/DigiCertCA.crt;    
@@ -287,7 +287,7 @@ nano /path/to/ca-certificates.crt
 
     sudo systemctl stop hashtopolis.service    
     nano /etc/hosts    
-    **<IP-Address> [domain.com](http://domain.com/)**    
+    <IP-Address> [domain.com](http://domain.com/)  
     sudo su hashtopolis    
     cd ~    
     backup files    
