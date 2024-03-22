@@ -2,11 +2,11 @@
 This guide explains how to deploy the new version of hashtopolis which now uses docker, and enable encrypted communication between the users and the server, and between the server and the agents. It also has guidance on data migration as well as solving common issues during installation.
 
 ## Install Hashtopolis following the standard guide and edit the .env file with passwords of your choosing:
-`MYSQL_ROOT_PASS=XXXXX`
-`MYSQL_DATABASE=hashtopolis`
+`MYSQL_ROOT_PASS=XXXXX
+MYSQL_DATABASE=hashtopolis`
 `MYSQL_USER=hashtopolis`
 `MYSQL_PASSWORD=XXXXX`
-    
+
 `HASHTOPOLIS_ADMIN_USER=admin`
 `HASHTOPOLIS_ADMIN_PASSWORD=XXXXX`
 `HASHTOPOLIS_DB_HOST=db`
